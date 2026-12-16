@@ -1,0 +1,13 @@
+Estacion_ID,Particulas_PM25,Nivel_CO2_ppm,Zona_Urbana
+AIR-001,10,390,Parque Natural
+AIR-002,12,405,Bosque
+AIR-003,9,385,Reserva
+AIR-004,14,410,Parque Natural
+AIR-005,145,950,Zona Industrial
+AIR-006,165,1100,Fundidora
+AIR-007,150,980,Corredor Pesado
+AIR-008,180,1150,Zona Industrial
+AIR-009,48,560,Centro Urbano
+AIR-010,55,600,Avenida Principal
+AIR-011,45,540,Comercial
+AIR-012,52,580,Centro Urbano
